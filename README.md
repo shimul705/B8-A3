@@ -98,7 +98,7 @@ Shows sales for events with more than two confirmed bookings. `WHERE` removes ca
 
 ## Viva Video
 
-[Watch the viva](PASTE_VIVA_LINK_HERE)
+[Watch the viva](https://drive.google.com/drive/folders/1T99CYjfRd3NPck9DqWRaUFm12N8erq-4)
 
 ## Conclusion
 
